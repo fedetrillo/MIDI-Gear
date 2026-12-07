@@ -1,0 +1,13 @@
+{
+  "name": "midigear",
+  "private": true,
+  "version": "0.9.0",
+  "type": "module",
+  "description": "MIDI Gear, a LUNA Add On by Fede Trillo",
+  "scripts": {
+    "serve": "ua-builder serve",
+    "pack": "ua-builder pack"
+  },
+  "author": "Fede Trillo <fedetrillo@gmail.com>",
+  "license": "SEE LICENSE IN LICENSE"
+}
