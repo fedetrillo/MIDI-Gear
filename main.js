@@ -6,7 +6,7 @@ import { PROFILES, GENERIC } from './profiles.js';
 import { LIBRARY } from './lib-index.js';
 import { I18N_MORE } from './i18n.js';
 
-const VERSION = '0.9.0';
+const VERSION = '0.9.1';
 const CTX = 'com.fedetrillo.midigear';
 const KEY = 'midigear.';
 const $ = (id) => document.getElementById(id);
@@ -817,7 +817,7 @@ function render() {
   const isWin = /win/i.test(navigator.platform || '') || /windows/i.test(navigator.userAgent);
   const paintStatic = () => {
     $('recallL').textContent = t('recall'); $('panic').textContent = t('panic'); $('panic').title = t('panicT');
-    $('beta').textContent = t('beta');
+    $('beta').textContent = t('beta'); $('ver').title = `${t('aboutT')}: ${t('about')}`;
     const q = el('b', '', '?'); $('help').replaceChildren(q, el('span', '', t('helpBtn'))); $('help').title = t('help');
     if ($('saved').textContent) $('saved').textContent = store ? t('saved') : t('notSaved');
     const wn = $('winnote'); wn.hidden = !isWin; wn.textContent = t('winNote');
@@ -840,6 +840,7 @@ function render() {
       { sel: () => (document.querySelector('#sections .sec') ? '#sections' : '#unit'), title: () => t('g3t'), text: () => t('g3') },
       { sel: () => (document.querySelector('.acts') ? '.acts' : 'header'), title: () => t('g4t'), text: () => t('g4') },
       { sel: '#help', title: () => t('zt'), text: () => t('z') },
+      { sel: '#ver', title: () => t('aboutT'), text: () => t('about') },
     ],
   });
   $('ver').onclick = async (ev) => {

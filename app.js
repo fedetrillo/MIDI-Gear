@@ -12598,6 +12598,8 @@ const I18N_MORE = {
 "g4t": "Presets and sessions",
 "g4": "Presets ▾ saves how the unit is set now and loads it with one click. Everything is saved with the session; turn on “Send to the units when the session opens” to get the sound back.",
 "zt": "Always at hand",
+"aboutT": "About MIDI Gear",
+"about": "MIDI Gear is an independent project and is not affiliated with, endorsed by or sponsored by any of the hardware manufacturers named. All product names and trademarks belong to their respective owners and are used only to identify compatible devices.",
 "z": "Open this guide again with the Guide button."
 },
 "es": {
@@ -12620,6 +12622,8 @@ const I18N_MORE = {
 "g4t": "Presets y sesiones",
 "g4": "Presets ▾ guarda cómo está ahora el aparato y lo carga con un clic. Todo se guarda con la sesión; activa «Enviar a los aparatos al abrir la sesión» para recuperar el sonido.",
 "zt": "Siempre a mano",
+"aboutT": "Sobre MIDI Gear",
+"about": "MIDI Gear es un proyecto independiente y no está afiliado, respaldado ni patrocinado por ninguno de los fabricantes de hardware mencionados. Todos los nombres de productos y marcas pertenecen a sus respectivos propietarios y se usan solo para identificar los aparatos compatibles.",
 "z": "Vuelve a abrir esta guía con el botón Guía."
 },
 "ca": {
@@ -12745,6 +12749,8 @@ const I18N_MORE = {
 "g4t": "Presets i sessions",
 "g4": "Presets ▾ desa com està ara l’aparell i el carrega amb un clic. Tot es desa amb la sessió; activa «Enviar als aparells en obrir la sessió» per recuperar el so.",
 "zt": "Sempre a mà",
+"aboutT": "Sobre MIDI Gear",
+"about": "MIDI Gear és un projecte independent i no està afiliat, avalat ni patrocinat per cap dels fabricants de maquinari esmentats. Tots els noms de productes i marques pertanyen als seus propietaris respectius i s'utilitzen només per identificar els aparells compatibles.",
 "z": "Torna a obrir aquesta guia amb el botó Guia.",
 "del": "Esborrar"
 },
@@ -12871,6 +12877,8 @@ const I18N_MORE = {
 "g4t": "Presets et sessions",
 "g4": "Presets ▾ enregistre le réglage actuel de l’appareil et le recharge en un clic. Tout est enregistré avec la session ; activez « Envoyer aux appareils à l’ouverture de la session » pour retrouver le son.",
 "zt": "Toujours à portée",
+"aboutT": "À propos de MIDI Gear",
+"about": "MIDI Gear est un projet indépendant, ni affilié, ni approuvé, ni sponsorisé par aucun des fabricants de matériel cités. Tous les noms de produits et marques appartiennent à leurs propriétaires respectifs et ne servent qu'à identifier les appareils compatibles.",
 "z": "Rouvrez ce guide avec le bouton Guide.",
 "del": "Supprimer"
 },
@@ -12997,6 +13005,8 @@ const I18N_MORE = {
 "g4t": "Presets und Sessions",
 "g4": "Presets ▾ speichert die aktuelle Einstellung des Geräts und lädt sie mit einem Klick. Alles wird mit der Session gespeichert; schalte „Beim Öffnen der Session an die Geräte senden“ ein, um den Sound zurückzuholen.",
 "zt": "Immer zur Hand",
+"aboutT": "Über MIDI Gear",
+"about": "MIDI Gear ist ein unabhängiges Projekt und steht in keiner Verbindung zu den genannten Hardware-Herstellern, wird von ihnen weder unterstützt noch gesponsert. Alle Produktnamen und Marken gehören ihren jeweiligen Inhabern und dienen nur zur Kennzeichnung kompatibler Geräte.",
 "z": "Öffne diese Anleitung wieder mit dem Button Anleitung.",
 "del": "Löschen"
 },
@@ -13123,6 +13133,8 @@ const I18N_MORE = {
 "g4t": "Preset e sessioni",
 "g4": "Preset ▾ salva come è impostato ora l’apparecchio e lo ricarica con un clic. Tutto si salva con la sessione; attiva «Invia agli apparecchi all’apertura della sessione» per ritrovare il suono.",
 "zt": "Sempre a portata di mano",
+"aboutT": "Informazioni su MIDI Gear",
+"about": "MIDI Gear è un progetto indipendente e non è affiliato, approvato né sponsorizzato da nessuno dei produttori di hardware citati. Tutti i nomi di prodotti e i marchi appartengono ai rispettivi proprietari e sono usati solo per identificare i dispositivi compatibili.",
 "z": "Riapri questa guida con il pulsante Guida.",
 "del": "Elimina"
 },
@@ -13249,6 +13261,8 @@ const I18N_MORE = {
 "g4t": "Presets e sessões",
 "g4": "Presets ▾ guarda como está agora o aparelho e carrega-o com um clique. Tudo é guardado com a sessão; ativa «Enviar aos aparelhos ao abrir a sessão» para recuperar o som.",
 "zt": "Sempre à mão",
+"aboutT": "Sobre o MIDI Gear",
+"about": "O MIDI Gear é um projeto independente e não é afiliado, endossado nem patrocinado por nenhum dos fabricantes de hardware mencionados. Todos os nomes de produtos e marcas pertencem aos respetivos proprietários e são usados apenas para identificar os dispositivos compatíveis.",
 "z": "Volta a abrir este guia com o botão Guia.",
 "del": "Apagar"
 }
@@ -13258,7 +13272,7 @@ const I18N_MORE = {
 // from its profile (profiles.js), sends what you change, follows what you change on the unit,
 // and keeps each unit's settings in the session so they can be sent again when it opens.
 
-const VERSION = '0.9.0';
+const VERSION = '0.9.1';
 const CTX = 'com.fedetrillo.midigear';
 const KEY = 'midigear.';
 const $ = (id) => document.getElementById(id);
@@ -14069,7 +14083,7 @@ function render() {
   const isWin = /win/i.test(navigator.platform || '') || /windows/i.test(navigator.userAgent);
   const paintStatic = () => {
     $('recallL').textContent = t('recall'); $('panic').textContent = t('panic'); $('panic').title = t('panicT');
-    $('beta').textContent = t('beta');
+    $('beta').textContent = t('beta'); $('ver').title = `${t('aboutT')}: ${t('about')}`;
     const q = el('b', '', '?'); $('help').replaceChildren(q, el('span', '', t('helpBtn'))); $('help').title = t('help');
     if ($('saved').textContent) $('saved').textContent = store ? t('saved') : t('notSaved');
     const wn = $('winnote'); wn.hidden = !isWin; wn.textContent = t('winNote');
@@ -14092,6 +14106,7 @@ function render() {
       { sel: () => (document.querySelector('#sections .sec') ? '#sections' : '#unit'), title: () => t('g3t'), text: () => t('g3') },
       { sel: () => (document.querySelector('.acts') ? '.acts' : 'header'), title: () => t('g4t'), text: () => t('g4') },
       { sel: '#help', title: () => t('zt'), text: () => t('z') },
+      { sel: '#ver', title: () => t('aboutT'), text: () => t('about') },
     ],
   });
   $('ver').onclick = async (ev) => {

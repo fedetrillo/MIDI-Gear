@@ -57,6 +57,16 @@ SPX2000, MX200, JD-Xi, MicroFreak…), 430 más de la librería MIDI Guide y MID
 demás. **Beta:** probado en macOS, **todavía no en Windows**. Si algo falla, haz Alt + clic en el
 número de versión para copiar un informe y envíalo a fedetrillo@gmail.com.
 
+## Disclaimer
+
+MIDI Gear is an independent project and is not affiliated with, endorsed by or sponsored by any of
+the hardware manufacturers named. All product names and trademarks belong to their respective owners
+and are used only to identify compatible devices.
+
+MIDI Gear es un proyecto independiente y no está afiliado, respaldado ni patrocinado por ninguno de
+los fabricantes de hardware mencionados. Todos los nombres de productos y marcas pertenecen a sus
+respectivos propietarios y se usan solo para identificar los aparatos compatibles.
+
 ## Credits
 
 The device library comes from the [MIDI Guide](https://github.com/pencilresearch/midi) dataset by

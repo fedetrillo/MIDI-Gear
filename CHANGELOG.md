@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.1 — 2026-12-07 (Beta)
+
+- Added a disclaimer: MIDI Gear is independent and not affiliated with or endorsed by any
+  manufacturer named. It is in the README, the Add On's description, the last step of the quick
+  guide and the version number's tooltip, in all 7 languages.
+
 ## 0.9.0 — 2026-12-07 (Beta)
 
 First public version.

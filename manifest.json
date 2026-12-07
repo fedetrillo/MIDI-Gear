@@ -3,10 +3,10 @@
   "id": "com.fedetrillo.midigear",
   "title": "MIDI Gear",
   "name": "MIDI Gear",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "manufacturer": "Fede Trillo",
   "contact": "fedetrillo@gmail.com",
-  "description": "Beta. Use your MIDI hardware like a plugin, from a window in LUNA: pick programs by name, turn its knobs and switches on screen, save presets and favourites, and get every unit's sound back with the session. Hand-made profiles for studio classics (Eleven Rack, SPX2000, MX200, JD-Xi, MicroFreak…), 430 more from the MIDI Guide library, and MIDI learn for anything else. 7 languages. Tested on macOS, not yet on Windows.",
+  "description": "Beta. Use your MIDI hardware like a plugin, from a window in LUNA: pick programs by name, turn its knobs and switches on screen, save presets and favourites, and get every unit's sound back with the session. Hand-made profiles for studio classics (Eleven Rack, SPX2000, MX200, JD-Xi, MicroFreak…), 430 more from the MIDI Guide library, and MIDI learn for anything else. 7 languages. Tested on macOS, not yet on Windows. Independent project, not affiliated with or endorsed by any manufacturer named; trademarks belong to their owners.",
   "categories": [
     "MIDI",
     "Control"
