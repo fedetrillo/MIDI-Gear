@@ -13338,7 +13338,7 @@ function libProfile(stub) {
 const allProfiles = () => [...PROFILES, ...userProfiles, ...LIB_STUBS];
 async function loadPrefs() {
   try {
-    prefs = luna.preferences.context(CTX);
+    prefs = luna.storage.context(CTX);
     userProfiles = (await prefs.get('profiles')) ?? [];
     presets = (await prefs.get('presets')) ?? {};
     progNames = (await prefs.get('programNames')) ?? {};

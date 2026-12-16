@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- **LUNA Builder SDK 3.1.3:** `vendor/luna.global.js` is now the 3.1.3 build (was 3.1.2). The manifest drops the unused `engines` field.
+- Your own profiles are kept with `luna.storage.context()`, the new name of `luna.preferences.context()` (same values, nothing to migrate).
+
 ## 0.9.1 — 2026-12-07 (Beta)
 
 - Added a disclaimer: MIDI Gear is independent and not affiliated with or endorsed by any
